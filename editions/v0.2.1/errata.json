@@ -1,0 +1,72 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24410001",
+  "concept_doi": "10.5281/zenodo.24409996",
+  "base_archive_sha256": "7f3e9894f20c1c82ed26e4357335b70467beea3b18cc7d7fb9ed385771e2e4fb",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 2,
+      "unit": "f02-r-c07",
+      "start": 10,
+      "end": 11,
+      "before": "為",
+      "after": "爲",
+      "decision": "採用",
+      "reason": "「霍亂」下字上部斜撇與爪形短筆相接，下有反折，與同幅左面第十欄同形，依手稿作「爲」。",
+      "source_image_sha256": "8237c225fbcc1ba0aff5e10784d6971055ced69714f3a0503ea481df6d2ea9c6",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00001552%2FRB00001552_00025_0.ptif/full/2300,/0/default.jpg",
+      "bbox_xyxy": [
+        1343,
+        284,
+        1472,
+        1326
+      ],
+      "base_frame_sha256": "8237c225fbcc1ba0aff5e10784d6971055ced69714f3a0503ea481df6d2ea9c6"
+    },
+    {
+      "id": "C002",
+      "frame": 2,
+      "unit": "f02-l-c10",
+      "start": 10,
+      "end": 11,
+      "before": "為",
+      "after": "爲",
+      "decision": "採用",
+      "reason": "「霍亂」下字起筆呈爪形，下有反折，與同幅右面第七欄同形，依手稿作「爲」。",
+      "source_image_sha256": "8237c225fbcc1ba0aff5e10784d6971055ced69714f3a0503ea481df6d2ea9c6",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00001552%2FRB00001552_00025_0.ptif/full/2300,/0/default.jpg",
+      "bbox_xyxy": [
+        391,
+        284,
+        520,
+        1326
+      ],
+      "base_frame_sha256": "8237c225fbcc1ba0aff5e10784d6971055ced69714f3a0503ea481df6d2ea9c6"
+    },
+    {
+      "id": "C003",
+      "frame": 3,
+      "unit": "f03-l-c05",
+      "start": 12,
+      "end": 13,
+      "before": "熙",
+      "after": "照",
+      "decision": "採用",
+      "reason": "署款「中山」下字左上似日，右上似召，下有四點。暫從「照」，與館目相合，保留「熙」「煕」異讀。日期後的全形空格計入字位。",
+      "source_image_sha256": "bf1538a564c795b095af0a8c825c8202e572ac21fb49910bb18b9e5c6fa17952",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00001552%2FRB00001552_00026_0.ptif/full/2300,/0/default.jpg",
+      "bbox_xyxy": [
+        726,
+        284,
+        854,
+        1211
+      ],
+      "base_frame_sha256": "bf1538a564c795b095af0a8c825c8202e572ac21fb49910bb18b9e5c6fa17952"
+    }
+  ]
+}

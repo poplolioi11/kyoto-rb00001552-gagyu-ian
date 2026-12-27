@@ -1,0 +1,15 @@
+{
+  "images_in_scope": 3,
+  "images_in_source_inventory": 3,
+  "image_states": {
+    "initial-read": 3
+  },
+  "tei_p5_schema": "passed",
+  "cff_1_2_0_schema": "passed",
+  "frozen_body_comparison": "passed",
+  "format_sha256": {
+    "transcription.json": "9fb75de3ca8053500e32f40b5deeb590fb9bddcd97a329338bfa009ba031cbd7",
+    "transcription.txt": "37adcbcf1d9d59ff0e23d1abb81af3348681fa28127b32142c8a9ddb88a613d9",
+    "transcription.tei.xml": "eae836d5cd66ade253d1f6a8f020d7dcba060061c196744b1a099a345b2f89a5"
+  }
+}
